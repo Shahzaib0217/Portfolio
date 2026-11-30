@@ -269,9 +269,8 @@ const history: Note[] = [
         <dt>Now</dt>
         <dd>
           <ul class="space-y-2">
-            <li><span class="font-medium">Founding Senior Engineer, <button type="button" data-open="bridge" class="link">Bridge</button></span> <span class="meta">since Aug 2025 · part-time</span><br /><span class="text-[var(--color-muted)]">First engineer. ~500 users.</span></li>
+            <li><span class="font-medium">Founding Senior Engineer, <button type="button" data-open="bridge" class="link">Bridge</button></span> <span class="meta">since Aug 2025 · part-time</span><br /><span class="text-[var(--color-muted)]">~500 users. 29 integrations (Salesforce, HubSpot, Attio + 26 others).</span></li>
             <li><span class="font-medium">Lead AI Product Engineer, <button type="button" data-open="dreamdesk" class="link">DreamDesk AI</button></span> <span class="meta">since Jan 2026 · full-time</span><br /><span class="text-[var(--color-muted)]">Voice and chat agents for Second Nature hometels, live at 3 locations.</span></li>
-            <li><span class="font-medium"><a href="https://zehn.school/" target="_blank" rel="noopener noreferrer" class="link">Zehn</a>, my side project</span> <span class="meta">since Sep 2026</span><br /><span class="text-[var(--color-muted)]">Computing and AI programmes for schools in Pakistan.</span></li>
           </ul>
         </dd>
 
@@ -314,11 +313,24 @@ const history: Note[] = [
         and agents that join the meeting and act on what was said. I joined as the first engineer;
         I now lead engineering across product and growth.
       </p>
-      <dl class="grid grid-cols-3 gap-px bg-[var(--color-rule)] border border-[var(--color-rule)] rounded-lg overflow-hidden mt-5">
+      <dl class="grid grid-cols-2 sm:grid-cols-4 gap-px bg-[var(--color-rule)] border border-[var(--color-rule)] rounded-lg overflow-hidden mt-5">
         <div class="bg-[var(--color-panel)] p-3"><dt class="label">MVP</dt><dd class="display text-3xl mt-1">2 mo</dd></div>
         <div class="bg-[var(--color-panel)] p-3"><dt class="label">Users</dt><dd class="display text-3xl mt-1">~500</dd></div>
-        <div class="bg-[var(--color-panel)] p-3"><dt class="label">DB queries</dt><dd class="display text-3xl mt-1">30×</dd></div>
+        <div class="bg-[var(--color-panel)] p-3"><dt class="label">Integrations</dt><dd class="display text-3xl mt-1">29</dd></div>
+        <div class="bg-[var(--color-panel)] p-3"><dt class="label">AI cost / turn</dt><dd class="display text-3xl mt-1">−57%</dd></div>
       </dl>
+      <div class="mt-5 rounded-lg border border-[var(--color-rule)] p-4">
+        <div class="flex items-baseline justify-between gap-3"><p class="label">Integrations I built</p><p class="label">16 MCP · 13 API</p></div>
+        <ul class="mt-3 flex flex-wrap gap-1.5" aria-label="Integrations via MCP">
+          {['Notion', 'Slack', 'Linear', 'ClickUp', 'Attio', 'Stripe', 'GitHub', 'Intercom', 'Apollo', 'Klaviyo', 'Mintlify', 'Fathom', 'Granola', 'Fireflies'].map(app => (
+            <li class="font-mono text-[0.7rem] px-2 py-1 rounded-md bg-[var(--color-wash)]">{app} <span class="text-[var(--color-signal)]">MCP</span></li>
+          ))}
+          {['Gmail', 'Google Docs', 'Google Calendar', 'Outlook', 'HubSpot', 'Salesforce', 'Zendesk', 'Asana', 'Zoom', 'Google Meet'].map(app => (
+            <li class="font-mono text-[0.7rem] px-2 py-1 rounded-md bg-[var(--color-wash)] text-[var(--color-muted)]">{app}</li>
+          ))}
+        </ul>
+        <p class="mt-3 text-[0.85rem] text-[var(--color-muted)] leading-relaxed">Plus Bridge’s own MCP server: 41 tools that let Claude and other MCP clients work inside Bridge.</p>
+      </div>
       <ul class="mt-5 space-y-2 text-[0.95rem] leading-relaxed">
         {bridge.points.slice(1, 5).map(p => <li class="bullet">{p}</li>)}
       </ul>

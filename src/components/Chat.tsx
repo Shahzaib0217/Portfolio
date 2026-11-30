@@ -20,7 +20,7 @@ const LOADING_MESSAGE_FIRST = "Pulling from my work history...";
 const STARTER_PROMPTS = [
   "What did you build at Bridge?",
   "How do you get a voice agent under 2 seconds?",
-  "Tell me about Zehn",
+  "What integrations and MCP servers have you built?",
   "I'm building an AI product, can you help?",
 ];
 
